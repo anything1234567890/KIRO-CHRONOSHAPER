@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# File for storing secrets (NEVER upload these!)
+.env
+
+# IDE/Editor specific files
+.vscode/
+.idea/

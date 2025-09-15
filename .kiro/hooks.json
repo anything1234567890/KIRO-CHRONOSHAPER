@@ -1,0 +1,15 @@
+{
+  "hooks": [
+    {
+      "id": "reality-bender-multi-fragment",
+      "name": "Multi-Fragment Reality Bender",
+      "description": "Rewrites physics code when any reality-bending fragment is activated",
+      "trigger": {
+        "type": "file_change",
+        "files": [".kiro/reality_bend_trigger.txt"]
+      },
+      "prompt": "🌌 REALITY BENDING ACTIVATED! 🌌\n\nA reality fragment has been activated! Check the trigger file to see which type:\n- ANTIGRAVITY_ACTIVATED: Enhance antigravity physics in REALITY BENDING ZONE\n- KINETIC_ENERGY_RELEASED: Enhance kinetic energy physics in KINETIC ENERGY ZONE  \n- TEMPORAL_REWIND_ACTIVATED: Enhance time manipulation in TEMPORAL PHYSICS ZONE\n- SPATIAL_SWAP_ACTIVATED: Enhance spatial manipulation in SPATIAL PHYSICS ZONE\n\nThe player is literally rewriting reality through code! Make the corresponding physics section more dramatic, fluid, and creative. This is Level 2 where players combine multiple fragments to solve complex puzzles.\n\nKey goals:\n1. Make the activated physics feel more powerful and responsive\n2. Add creative interactions between different fragment types\n3. Enable emergent gameplay where players can combine abilities\n4. The code should reflect that reality itself is being rewritten\n\nRemember: Players should be able to find infinite creative solutions by combining these abilities!",
+      "autoApprove": false
+    }
+  ]
+}

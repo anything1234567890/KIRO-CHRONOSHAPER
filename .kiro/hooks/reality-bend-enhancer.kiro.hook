@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Reality Bend Physics Enhancer",
+  "description": "Triggers when reality_bend_trigger.txt is created or modified to enhance antigravity mechanics in main.py within REALITY BENDING ZONE sections, making them more fluid and dramatic for real-time code rewriting gameplay",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      ".kiro/reality_bend_trigger.txt"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "The reality bending trigger has been activated! Please enhance the physics code in main.py within the sections marked \"REALITY BENDING ZONE\". Focus on improving the antigravity mechanics to make them more fluid and dramatic. The player has collected an antigravity fragment and interacted with a console, so the code should be rewritten to represent the concept that the player is literally rewriting reality through code. Make the antigravity effects more immersive and dynamic for the real-time gameplay experience."
+  }
+}
